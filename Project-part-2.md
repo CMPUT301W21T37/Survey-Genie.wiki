@@ -1,0 +1,1 @@
+[UML_Project part 2](https://github.com/CMPUT301W21T37/Survey-Genie/blob/main/doc/UML_Proj%202.png)
